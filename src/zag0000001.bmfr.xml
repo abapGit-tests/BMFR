@@ -2,12 +2,15 @@
 <abapGit version="v1.0.0" serializer="LCL_OBJECT_BMFR" serializer_version="v1.0.0">
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
+   <DF14A>
+    <DF14A>
+     <FCTR_ID>ZAG0000001</FCTR_ID>
+     <TRMAPPL>AC</TRMAPPL>
+    </DF14A>
+   </DF14A>
    <DF14L>
     <DF14L>
      <FCTR_ID>ZAG0000001</FCTR_ID>
-     <AS4LOCAL>A</AS4LOCAL>
-     <RELE>758</RELE>
-     <LSTRELE>758</LSTRELE>
      <ARIID>005056ACB0C61FE1BFD8B1D5BB4D03EF</ARIID>
      <PS_POSID>ZAG-TST</PS_POSID>
     </DF14L>
@@ -16,7 +19,6 @@
     <DF14T>
      <LANGU>E</LANGU>
      <FCTR_ID>ZAG0000001</FCTR_ID>
-     <AS4LOCAL>A</AS4LOCAL>
      <NAME>abapGit BMFR test</NAME>
     </DF14T>
    </DF14T>
